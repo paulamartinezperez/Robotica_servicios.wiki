@@ -14,5 +14,5 @@ El resultado es el siguiente:
 Como último paso, una vez que tenemos ya el contorno de la linea de la pista vamos a ver en que parte de la imagen está situado, esto nos va a servir para las curvas, ya que si por ejemplo, nuestra linea está en el lado derecho, es que en nuestra pista hay una curva hacia ese lado, en cambio si se encuentra en el centro de la imagen, es que la pista es en linea recta.   
 Para controlar esto con el coche autónomo,hemos creado una máquina de estados, la cual esta dividida en 3 rectangulos; uno esta formado por el centro de la imagen, el siguiente por los lados intermedios y por último por las esquinas de la imagen, dependiendo de que caso esta se crearon 3 controladores distintos. En el primer caso solo le mandamos velocidad a V (Velocidad lineal), en el segundo caso, V (Velocidad lineal) lo mantenemos constante pero W (velocidad angular) creamos un controlador P y por último en los extremos creamos un controlado PD para la W (velocidad angular) y constante V (Velocidad lineal)
 
-## Resultado
+## SOLUCIÓN
 El siguiente enlace lleva al video del resultado de la practica: [pulsa aqui](https://www.youtube.com/watch?v=Dm_eZvxL28s)
