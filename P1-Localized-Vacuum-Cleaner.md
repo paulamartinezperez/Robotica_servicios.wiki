@@ -3,5 +3,14 @@ El objetivo de este ejercicio es implementar la lógica de un algoritmo de naveg
 ![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/Vacumm-cleaner-portada.png)
 
 ## PASOS A SEGUIR
+### Transformadas 
+ 
+### Movimientos básicos   
+En este ejercicio vamos a tener 2 movimientos basicos: girar 90 grados, dependiendo de la posición y de las casillas de alrededor, primero se intenta girar a la derecha y sino está la casilla de su derecha disponible, a la izquierda (algoritmo BSA) y el otro movimiento básico es continuar recto de 1 casilla a otra.
+#### Giro 90 grados   
+#### Continuar recto  
+
+### Algoritmo BSA   
+
 
 ## RESULTADOS
