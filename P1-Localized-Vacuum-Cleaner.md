@@ -31,7 +31,7 @@ El algoritmo BSA es el que vamos a usar para recorrer toda la casa, lo cual vamo
 El algoritmo de búsqueda por anchura lo vamos a usar para ir desde la posición actual a la posición de retorno cuando en nuestro alrededor ya no tenemos ninguna celdilla libre (obstáculo real o obstáculo ficticio). Por lo que es algoritmo que vamos a programar es el siguiente.
 1. Comprobamos que las celdillas que tenemos alrededor no son un obstaculo real
 2. Las celdillas que no son obstaculo real de nuestro alrededor le calculamos la distancia euclídea con el punto de retorno, la que tenga menos distancia es nuestra siguiente posición
-3. Nos movemos a la posición conseguida en el paso anterior, teniendo en cuenta la orientación y repetimos los pasos 1 y 2 hasta llegar a la casilla de retorno
-![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/a27e73ed48ec29d9dced48e7e1aa911d.gif)
+3. Nos movemos a la posición conseguida en el paso anterior, teniendo en cuenta la orientación y repetimos los pasos 1 y 2 hasta llegar a la casilla de retorno  
+![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/a27e73ed48ec29d9dced48e7e1aa911d.gif)  
 
 ## RESULTADOS
