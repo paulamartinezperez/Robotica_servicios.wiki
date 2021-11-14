@@ -4,13 +4,25 @@ El objetivo de este ejercicio es implementar la lógica de un algoritmo de naveg
 
 ## PASOS A SEGUIR
 ### Transformadas 
- 
-### Movimientos básicos   
-En este ejercicio vamos a tener 2 movimientos basicos: girar 90 grados, dependiendo de la posición y de las casillas de alrededor, primero se intenta girar a la derecha y sino está la casilla de su derecha disponible, a la izquierda (algoritmo BSA) y el otro movimiento básico es continuar recto de 1 casilla a otra.
-#### Giro 90 grados   
-#### Continuar recto  
+ Uno de los puntos que tenemos que abarcar en nuestro programa, es el cambio de coordenadas entre gazebo y nuestro mundo de rejilla. Para esto vamos a necesitar definir lo primero de cuantas filas y columnas queremos nuestra rejilla por la cual vamos a guiarnos para navegar.   
+En mi caso cogí que estuviera formada por 34 filas y 34 columnas. Una vez tengamos esto, vamos a ir recorriendo la imagen pixel a pixel proporcionada en Unibotics para marcar en nuestra rejilla si hay un obstáculo en cada casilla o no. El resultado es el siguiente:  
+![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/rejilla.png)
+Una vez tengamos todo esto definido, vamos a coger diferentes puntos tanto en gazebo como en nuestra rejilla para conseguir las rectas para el cambio de coordenadas. Estas van a tener la siguiente forma: _**x = -a*x'+b**_ y _**y=c*y'+d**_, donde x' e y' son las posiciones en gazebo y x e y son las posiciones en la rejilla.  
+Podemos conseguir estas rectas a través de geogebra, definiendo los puntos y buscando su ajuste lineal. En la siguiente imagen podemos ver un ejemplo de lo explicado ( D y E definen una recta y B y A otra).  
+![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/geogebra.png)
 
+### Movimientos básicos   
+En este ejercicio vamos a tener 2 movimientos básicos: girar 90 grados, dependiendo de la posición y de las casillas de alrededor, primero se intenta girar a la derecha y sino está la casilla de su derecha disponible, a la izquierda (algoritmo BSA) y el otro movimiento básico es continuar recto de 1 casilla a otra.  
+
+#### Giro 90 grados   
+Para definir el movimiento básico de giro, vamos a apoyarnos en el dato de la orientación del robot, la cual podemos conseguir con **HAL.getPose3d().yaw**. Sabiendo que los angulos del robot en el mapa son estos:  
+![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/ROBOT_GAZEBO.png)  
+Podemos crear un bucle el cual hasta que aproximadamente (en mi caso con un error menor a 0.03), la posición proporcionada por **HAL.getPose3d().yaw** sea la posicion que queremos, la cual puede ser 0,-1.57,3.14,1.57 (dibujo anterior)
+#### Continuar recto  
+Para definir el movimiento básico de movimiento necesitamos la posición actual y su orientación, con esto vamos a mandarle al robot, dependiendo de su orientación que continué hacia delante, es decir si el robot está orientado hacia el norte, sería restarle 1 posición en x, en cambio si está orientado hacia el sur, seria sumarle una posición a x. En cambio, si está orientado hacia el oeste, tendríamos que restarle 1 posición a y y si estuviera orientado hacia el este, sumaríamos 1 posición a y.
 ### Algoritmo BSA   
+
+### Algoritmo BFS
 
 
 ## RESULTADOS
