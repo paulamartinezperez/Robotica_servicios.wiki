@@ -26,7 +26,9 @@ El algoritmo BSA es el que vamos a usar para recorrer toda la casa, lo cual vamo
 * Cuando tenemos al rededor todas las celdillas visitadas, vamos a ir las no visitadas , las cuales llamaremos punto de retorno, vamos a decidir cual es esta casilla buscado está mas cerca de la que está nuestro robot ahora a través de la distancia euclidiana (algoritmo BFS)
  
 
-![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/bsa.png)
+![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/bsa.png)  
+En la siguiente imagen vamos a ver la primera espiral que hace el robot en la casa, una vez acabe esta, va a usar el algoritmo BFS para ir a la siguiente zona.  
+![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/espiral.png)  
 ### Algoritmo BFS  
 El algoritmo de búsqueda por anchura lo vamos a usar para ir desde la posición actual a la posición de retorno cuando en nuestro alrededor ya no tenemos ninguna celdilla libre (obstáculo real o obstáculo ficticio). Por lo que es algoritmo que vamos a programar es el siguiente.
 1. Comprobamos que las celdillas que tenemos alrededor no son un obstaculo real
@@ -35,3 +37,5 @@ El algoritmo de búsqueda por anchura lo vamos a usar para ir desde la posición
 ![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/a27e73ed48ec29d9dced48e7e1aa911d.gif)  
 
 ## RESULTADOS
+He subido un video de la ejecución en el siguiente enlace: [pincha aqui](https://youtu.be/HXB-rbOVdJg)
+![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/youtube.png)
