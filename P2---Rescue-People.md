@@ -16,7 +16,7 @@ Una vez estamos en la zona tenemos dos opciones pare recorrerla, hacer una espir
 Para hacer esta, tenemos que delimitarla, en mi paso use rescue_x_min, rescue_x_max, rescue_y_min y rescue_y_max. Cuando el drone esté dentro de esta zona siempre va a continuar recto, en cuanto llegue al limite, va a girar 90 grados en el sentido correspondiente, avanzar "x" distancia y volver a girar 90 grados en el sentido correspondiente para ubicarse de manera que pueda volver a continuar recto. Podemos ver gráficamente el resultado en la siguiente imagen:  
 ![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/recorrido_barrido.png)
 ### Reconocimiento de personas  
-TODO
+Para esta parte vamos a cargar con la función de opecv **CascadeClassifier** el fichero _haarcascade_frontalface_default.xml_ el cual usaremos para reconocer caras. Una vez tengamos esto, vamos a ir pasando a la función creada para reconocer caras la imagen que está viendo la cámara en cada momento (primero pasaremos la imagen a escala de grises) y comprobando si reconoce algún rostro o no, para esto, tenemos que por cada imagen ir girandola 90 grados por si la imagen se encuentra rotada para que reconozca el rostro. 
 
 ## RESULTADOS  
 He subido un video de la ejecución en el siguiente enlace (grabación pantalla) : [pincha aqui](https://youtu.be/7OJCvsoJ3Cg)
