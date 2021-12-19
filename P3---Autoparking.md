@@ -32,8 +32,11 @@ En la cuarta fase, vamos a enderezar el coche, es decir que el angulo sea 0, par
 Por último, cuando ya tenemos el coche dentro, comprobando los dos láser, delantero y trasero, vemos si estamos muy pegados de alguno de los dos y si es el caso, pues centramos el coche en el centro de la plaza.   
 <p align="center"> 
 <img src="https://github.com/paulamartinezperez/Robotica_servicios/blob/main/5.gif" width="500">
-</p> 
-## RESULTADOS
+</p>     
+
+
+
+## RESULTADOS    
 He subido un video de la ejecución en el siguiente enlace : [pincha aqui](https://youtu.be/wUETRZLL4lU)
 ![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/video1_autoparking.png)
 
