@@ -34,12 +34,15 @@ Por último, cuando ya tenemos el coche dentro, comprobando los dos láser, dela
 <img src="https://github.com/paulamartinezperez/Robotica_servicios/blob/main/5.gif" width="500">
 </p>     
 
-
+### MEJORAS
+Una de las mejoras que he programado es la siguiente: si de repente aparece un obstáculo en el sitio, el coche tiene que parar en seco y sacar por el terminal un mensaje en el que dice que hay un obstáculo, esto se debe por ejemplo a que algún peatón interrumpa sin darse cuenta la ejecución del coche o por cualquier otro motivo de seguridad. En el siguiente enlace podemos ver un ejemplo : [video mejora](https://youtu.be/XkyPcHXxc5E)
 
 ## RESULTADOS    
-He subido un video de la ejecución en el siguiente enlace : [pincha aqui](https://youtu.be/wUETRZLL4lU)
+He subido un vídeo de la ejecución en el siguiente enlace : [pincha aqui](https://youtu.be/wUETRZLL4lU)
 ![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/video1_autoparking.png)
 
-Otro video de la ejecución en el siguiente enlace : [pincha aqui](https://youtu.be/aN1X_3okEoQ)
+Otro vídeo de la ejecución en el siguiente enlace : [pincha aqui](https://youtu.be/aN1X_3okEoQ)
 ![](https://github.com/paulamartinezperez/Robotica_servicios/blob/main/imagenes/video2_autoparking.png)
+
+Ultimo vídeo de la ejecución en el siguiente enlace: [pincha aqui](https://youtu.be/nLOYkkre_6E)
 
